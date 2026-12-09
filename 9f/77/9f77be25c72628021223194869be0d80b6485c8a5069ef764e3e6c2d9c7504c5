@@ -1,0 +1,5 @@
+---
+openapi-schema: OutgoingWebhook
+title: "Outgoing Webhook"
+sidebarTitle: "Outgoing Webhook"
+---
